@@ -1,12 +1,12 @@
-Baseado no OWASP ASVS.
+Baseado no OWASP ASVS 4.0.2.
+
+[Arquivo: login.php](https://github.com/mesaque/fiap-welcome-to-cloud-fase-2/blob/master/login.php)
+
 
 ### V1.2 Authentication Architectural Requirements
 
-```php
-login.php
 
-```
-1.2.1 - Não foi informado se o acesso ao banco para a pesquisa de dados tem baixos privilégios
-1.2.2 - Não foi informado sob se a comunicação está sendo feito sob SSL
-1.2.3 - Não foi informado se existe um sistema de monitoramento para verificação de abusos 
-1.2.4 - Não foi informado como foi definido as regras de força de senha, salts  
+- 1.2.1 - Não foi informado se o acesso ao banco para a pesquisa de dados tem baixos privilégios
+- 1.2.2 - Não foi informado sob se a comunicação está sendo feito sob SSL
+- 1.2.3 - Não foi informado se existe um sistema de monitoramento para verificação de abusos 
+- 1.2.4 - Não foi informado como foi definido as regras de força de senha, salts  
