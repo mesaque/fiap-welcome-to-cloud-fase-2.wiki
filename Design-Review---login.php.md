@@ -11,5 +11,5 @@ Baseado no OWASP ASVS 4.0.2.
 - 1.2.3 - Não foi informado se existe um sistema de monitoramento para verificação de abusos 
 - 1.2.4 - Não foi informado como foi definido as regras de força de senha, salts
 
-Não contempla ainda:
-2.1.1, 2.1.2, 2.1.3, 2.1.4, 2.1.5, 2.1.6, 2.1.7
+Não contempla também:
+2.1.1, 2.1.2, 2.1.3, 2.1.4, 2.1.5, 2.1.6, 2.1.7, 2.1.8, 2.1.9, 2.1.10, 2.1.11, 2.1.12
