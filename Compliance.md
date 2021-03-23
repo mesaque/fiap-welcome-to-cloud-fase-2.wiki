@@ -1,5 +1,5 @@
-## # O que é Compliance?
+## O que é Compliance?
 
-## # ISO
+## ISO
 
-## # Estratégias de Compliance
+## Estratégias de Compliance
