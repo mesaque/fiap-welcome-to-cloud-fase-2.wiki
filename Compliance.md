@@ -21,7 +21,6 @@ Sua mitigação pode ser feita em duas etapadas separadas afim de cobrir o mãxi
 1. As mesmas práticas utilizadas na execução de código arbitário pode ser utilizado para contornar o acesso ao shell e escalonamento de privilégios, como executar o serviço do sistema de banco de dados numa conta de acesso limitado no sistema operacional garantindo acesso somente aos recursos necessários para a sua execução
 1. Rodar o sistema de banco de dado em um container adiciona uma camada a mais de mitigação.
 1. Para previnir que a execução de queries arbitrárias no banco de dados que impactem outras aplicações ali conectadas a conta utilizada pela nossa aplicação deve ser configurada a modo de somente ter os privilégios necessarios para a sua operação, se limitando apenas ao que o modelo de dados explicita.
-1. Por fim, e o mais importante nesse cenário, a utilização de metodos garantidamente seguros
-
+1. Por fim, e o mais importante nesse cenário, a utilização de mais seguros de se gerar uma query ao banco de dados, o próprio módulo de SQL do PHP permite um uso mais seguro de se passar variáveis ao conector do banco de dados sem a necessidade de se concatenar variáveis.
 
 ## ISO
